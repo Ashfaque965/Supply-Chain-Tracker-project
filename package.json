@@ -1,0 +1,14 @@
+{
+  "name": "supply-chain-tracker",
+  "version": "1.0.0",
+  "description": "Blockchain-powered supply chain tracking system",
+  "private": true,
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
